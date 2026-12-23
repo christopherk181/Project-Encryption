@@ -76,164 +76,162 @@ String subEncryption(String s, char[] sub, char[] sub2){
      if(ch == 65){
       bld+= "Apple";
     }
-    elseif(ch == 66){
+    else if(ch == 66){
       bld+= "Books";
     }
-    elseif(ch ==67){
+    else if(ch ==67){
       bld+= "Cake";
     }
-    elseif(ch == 68){
+    else if(ch == 68){
       bld+= "Door";
     }
-    elseif(ch ==69){
+    else if(ch ==69){
       bld+= "Engine";
     }
-    elseif(ch == 70){
+    else if(ch == 70){
       bld+= "Fiber";
     }
-    elseif(ch ==71){
+    else if(ch ==71){
       bld+= "Gas";
     }
-    elseif(ch == 72){
+    else if(ch == 72){
       bld+= "Hazard";
     }
-    elseif(ch ==73){
+    else if(ch ==73){
       bld+= "Ice";
     }
-    elseif(ch == 74){
+    else if(ch == 74){
       bld+= "Jewelry";
     }
-    elseif(ch ==75){
+    else if(ch ==75){
       bld+= "Knight";
     }
-    elseif(ch ==76){
+    else if(ch ==76){
       bld+= "Lamp";
     }
-    elseif(ch ==77){
+    else if(ch ==77){
       bld+= "Monitor";
     }
-    elseif(ch ==78){
+    else if(ch ==78){
       bld+= "Nut";
     }
-    elseif(ch ==79){
+    else if(ch ==79){
       bld+= "Orange";
     }
-    elseif(ch ==80){
+    else if(ch ==80){
       bld+= "Payment";
     }
-    elseif(ch ==81){
+    else if(ch ==81){
       bld+= "Queen";
     }
-    elseif(ch ==82){
+    else if(ch ==82){
       bld+= "Raise";
     }
-    elseif(ch ==83){
+    else if(ch ==83){
       bld+= "Same";
     }
-    elseif(ch ==84){
+    else if(ch ==84){
       bld+= "Train";
     }
-    elseif(ch ==85){
+    else if(ch ==85){
       bld+= "Umbrella";
     }
-    elseif(ch ==86){
+    else if(ch ==86){
       bld+= "Van";
     }
-    elseif(ch ==87){
+    else  if(ch ==87){
       bld+= "Wash";
     }
-    elseif(ch ==88){
+    else if(ch ==88){
       bld+= "Xylophone";
     }
-    elseif(ch ==89){
+    else if(ch ==89){
       bld+= "Yoyo";
     }
-    elseif(ch ==90){
+    else if(ch ==90){
       bld+= "Zombie";
     }
-    if(ch == 97){
+    else if(ch == 97){
       bld+= "apple";
     }
-    elseif(ch == 98){
+    else if(ch == 98){
       bld+= "books";
     }
-    elseif(ch ==99){
+    else if(ch ==99){
       bld+= "cake";
     }
-    elseif(ch == 100){
+    else if(ch == 100){
       bld+= "door";
     }
-    elseif(ch ==101){
+    else if(ch ==101){
       bld+= "engine";
     }
-    elseif(ch == 102){
+    else if(ch == 102){
       bld+= "fiber";
     }
-    elseif(ch ==103){
+    else if(ch ==103){
       bld+= "gas";
     }
-    elseif(ch == 104){
+    else if(ch == 104){
       bld+= "hazard";
     }
-    elseif(ch ==105){
+    else if(ch ==105){
       bld+= "ice";
     }
-    elseif(ch == 106){
+    else if(ch == 106){
       bld+= "jewelry";
     }
-    elseif(ch ==107){
+    else if(ch ==107){
       bld+= "knight";
     }
-    elseif(ch ==108){
+    else if(ch ==108){
       bld+= "lamp";
     }
-    elseif(ch ==109){
+    else if(ch ==109){
       bld+= "monitor";
     }
-    elseif(ch ==110){
+    else if(ch ==110){
       bld+= "nut";
     }
-    elseif(ch ==111){
+    else if(ch ==111){
       bld+= "orange";
     }
-    elseif(ch ==112){
+    else if(ch ==112){
       bld+= "payment";
     }
-    elseif(ch ==113){
+    else if(ch ==113){
       bld+= "queen";
     }
-    
-    elseif(ch ==114){
+    else if(ch ==114){
       bld+= "raise";
     }
-    elseif(ch ==115){
+    else if(ch ==115){
       bld+= "same";
     }
-    elseif(ch ==116){
+    else if(ch ==116){
       bld+= "train";
     }
-    elseif(ch ==117){
+    else if(ch ==117){
       bld+= "umbrella";
     }
-    elseif(ch ==118){
+    else if(ch ==118){
       bld+= "van";
     }
-    elseif(ch ==119){
+    else if(ch ==119){
       bld+= "wash";
     }
-    elseif(ch ==120){
+    else if(ch ==120){
       bld+= "xylophone";
     }
-    elseif(ch ==121){
+    else if(ch ==121){
       bld+= "yoyo";
     }
-    elseif(ch ==122){
+    else if(ch ==122){
       bld+= "zombie";
     }
     bld+=(int)ascii;
+    return bld;
   }
- 
-  return bld;
 }
 int ceaser_cipher(String txt){
   String bld = "";
@@ -241,11 +239,11 @@ int ceaser_cipher(String txt){
   String ascii = (char)ch;
   int ascii2 = ascii+=2;
   if(ascii2 > 90){
-    ascii2 += 6
+    ascii2 = ascii + 6;
     bld+= (int)ascii2;
   }
-  elseif(ascii2 > 122){
-  ascii2 -= 56
+  else if(ascii2 > 122){
+    ascii2 -- 56;
   bld+= (int)ascii2;
 }
 
@@ -262,157 +260,157 @@ String Binaryencryption(String s, char[] sub, char[] sub2){
      if(ch == 65){
       bld+= "01000001 ";
     }
-    elseif(ch == 66){
+    else if(ch == 66){
       bld+= "01000010 ";
     }
-    elseif(ch ==67){
+    else if(ch ==67){
       bld+= "01000011 ";
     }
-    elseif(ch == 68){
+    else if(ch == 68){
       bld+= "01000100 ";
     }
-    elseif(ch ==69){
+    else if(ch ==69){
       bld+= "01000101 ";
     }
-    elseif(ch == 70){
+    else if(ch == 70){
       bld+= "01000110 ";
     }
-    elseif(ch ==71){
+    else if(ch ==71){
       bld+= "01000111 ";
     }
-    elseif(ch == 72){
+    else if(ch == 72){
       bld+= "01001000 ";
     }
-    elseif(ch ==73){
+    else if(ch ==73){
       bld+= "01001001 ";
     }
-    elseif(ch == 74){
+    else if(ch == 74){
       bld+= "01001010 ";
     }
-    elseif(ch ==75){
+    else if(ch ==75){
       bld+= "01001011 ";
     }
-    elseif(ch ==76){
+    else if(ch ==76){
       bld+= "01001100 ";
     }
-    elseif(ch ==77){
+    else if(ch ==77){
       bld+= "01001101 ";
     }
-    elseif(ch ==78){
+    else if(ch ==78){
       bld+= "01001110 ";
     }
-    elseif(ch ==79){
+    else if(ch ==79){
       bld+= "01001111 ";
     }
-    elseif(ch ==80){
+    else if(ch ==80){
       bld+= "01010000 ";
     }
-    elseif(ch ==81){
+    else if(ch ==81){
       bld+= "01010001 ";
     }
-    elseif(ch ==82){
+    else if(ch ==82){
       bld+= "01010010 ";
     }
-    elseif(ch ==83){
+    else  if(ch ==83){
       bld+= "01010011 ";
     }
-    elseif(ch ==84){
+    else if(ch ==84){
       bld+= "01010100 ";
     }
-    elseif(ch ==85){
+    else if(ch ==85){
       bld+= "01010101 ";
     }
-    elseif(ch ==86){
+    else if(ch ==86){
       bld+= "01010110 ";
     }
-    elseif(ch ==87){
+    else if(ch ==87){
       bld+= "01010111 ";
     }
-    elseif(ch ==88){
+    else if(ch ==88){
       bld+= "01011000 ";
     }
-    elseif(ch ==89){
+    else if(ch ==89){
       bld+= "01011001  ";
     }
-    elseif(ch ==90){
+    else if(ch ==90){
       bld+= "01011010  ";
     }
-    if(ch == 97){
+    else if(ch == 97){
       bld+= "01100001 ";
     }
-    elseif(ch == 98){
+    else if(ch == 98){
       bld+= "01100010 ";
     }
-    elseif(ch ==99){
+    else if(ch ==99){
       bld+= "01100011 ";
     }
-    elseif(ch == 100){
+    else  if(ch == 100){
       bld+= "01100100 ";
     }
-    elseif(ch ==101){
+    else if(ch ==101){
       bld+= "01100101 ";
     }
-    elseif(ch == 102){
+    else if(ch == 102){
       bld+= "01100110 ";
     }
-    elseif(ch ==103){
+    else if(ch ==103){
       bld+= "01100111 ";
     }
-    elseif(ch == 104){
+    else if(ch == 104){
       bld+= "01101000 ";
     }
-    elseif(ch ==105){
+    else if(ch ==105){
       bld+= "01101001 ";
     }
-    elseif(ch == 106){
+    else if(ch == 106){
       bld+= "01101010 ";
     }
-    elseif(ch ==107){
+    else if(ch ==107){
       bld+= "01101011 ";
     }
-    elseif(ch ==108){
+    else if(ch ==108){
       bld+= "01101100 ";
     }
-    elseif(ch ==109){
+    else if(ch ==109){
       bld+= "01101101 ";
     }
-    elseif(ch ==110){
+    else if(ch ==110){
       bld+= "01101110 ";
     }
-    elseif(ch ==111){
+    else if(ch ==111){
       bld+= "01101111 ";
     }
-    elseif(ch ==112){
+    else if(ch ==112){
       bld+= "01110000 ";
     }
-    elseif(ch ==113){
+    else if(ch ==113){
       bld+= "01110001 ";
     }
-    elseif(ch ==114){
+    else if(ch ==114){
       bld+= "01110010 ";
     }
-    elseif(ch ==115){
+    else if(ch ==115){
       bld+= "01110011 ";
     }
-    elseif(ch ==116){
+    else if(ch ==116){
       bld+= "01110100 ";
     }
-    elseif(ch ==117){
+    else if(ch ==117){
       bld+= "01110101 ";
     }
-    elseif(ch ==118){
+    else if(ch ==118){
       bld+= "01110110 ";
     }
-    elseif(ch ==119){
+    else if(ch ==119){
       bld+= "01110111 ";
     }
-    elseif(ch ==120){
+    else if(ch ==120){
       bld+= "01111000 ";
     }
-    elseif(ch ==121){
+    else if(ch ==121){
       bld+= "01111001 ";
     }
-    elseif(ch ==122){
+    else if(ch ==122){
       bld+= "01111010";
     }
     bld+=(int)ascii;
